@@ -1,5 +1,7 @@
+import Board from "./Board";
+
 const Game = () => {
-  return <div>Game</div>;
+  return <Board />;
 };
 
 export default Game;
